@@ -45,19 +45,12 @@ Learning human-robot collaboration from videos of two people and a few robot dem
 </tr>
 <tr>
 <td width="320" align="center" valign="top">
-<a href="https://bi-yunfei.github.io/agv-formation/"><img src="assets/agv_formation.gif" width="300" alt="Simulated AGV formation during a safety stop: without coupling (grey) the formation tears apart, with the cascade coupling (blue) the other vehicles wait"></a>
-<br><br>
-<a href="https://www.siemens.com/"><img src="assets/logos/siemens.png" height="54" alt="Siemens AG"></a>
 </td>
 <td valign="top">
 
-**[Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling](https://bi-yunfei.github.io/agv-formation/)**<br>
-<sub>arXiv preprint 2026 · research internship at Siemens Technology Center Garching, 2025</sub>
+**Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling**
 
-<a href="https://arxiv.org/abs/2611.32409"><img src="https://img.shields.io/badge/arXiv-2611.32409-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2611.32409"></a> <a href="https://github.com/Yunfei-Bi8/Delay-tolerant-agv-formation/tree/release"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Code on GitHub"></a> <a href="https://bi-yunfei.github.io/agv-formation/"><img src="https://img.shields.io/badge/Project-page-2e62e8?style=flat-square" alt="Project page"></a>
-
-- **Cascade design:** delayed Wi-Fi data only shift each AGV's own reference, so the coupling cannot destroy tracking for any bounded delay on directed, switching graphs; a direct coupling of the delayed errors stays stable for every delay only below a gain threshold.
-- **Evaluated:** full Lyapunov proofs and 5,944 simulation runs; the cascade never failed (up to 4&nbsp;s latency and 12 vehicles) and cut the formation error by 47&nbsp;% after a safety stop and by 21&nbsp;% after a traction loss.
+<img src="https://img.shields.io/badge/coming%20soon-2e62e8?style=flat-square" alt="coming soon">
 
 </td>
 </tr>
@@ -94,7 +87,7 @@ Learning human-robot collaboration from videos of two people and a few robot dem
 <td><b>Learning Systems and Robotics Lab, TUM</b> · master's thesis and teaching assistant<br><sub>03/2026 – present · trustworthy human-robot collaboration; TA for Advanced Robot Learning and Decision Making</sub></td>
 </tr>
 <tr>
-<td width="200" align="center"><a href="https://www.siemens.com/"><img src="assets/logos/siemens.png" height="46" alt="Siemens AG"></a></td>
+<td width="200" align="center"></td>
 <td><b>Siemens AG</b>, Technology Center Garching · research intern<br><sub>08/2025 – 11/2025 · Lyapunov-based formation control of mobile robots</sub></td>
 </tr>
 <tr>
